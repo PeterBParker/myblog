@@ -55,7 +55,7 @@ This is apparently true even if that file doesn't exist. The latest Podman docs 
 
 I prompt Claude to determine if there a minimum version requirement for its Ansible script to work. 
 
-![screenshot of claude chat[stumping-claude-1]]
+![screenshot of claude chat](stumping-claude-1)
 
 Disappointing, and rather revealing as to the limits of this model. I wanted it to:
 
